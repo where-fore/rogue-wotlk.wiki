@@ -1,1 +1,0 @@
-[Tailoring Swordguard Embroidery](https://wotlkdb.com/?spell=55777): ??
