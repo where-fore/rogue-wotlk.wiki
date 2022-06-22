@@ -1,1 +1,1 @@
-blinkstrike is 1ppm
+[Tailoring Swordguard Embroidery](https://wotlkdb.com/?spell=55777): ??
