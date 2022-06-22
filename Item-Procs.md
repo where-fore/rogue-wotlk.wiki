@@ -1,0 +1,1 @@
+blinkstrike is 1ppm
