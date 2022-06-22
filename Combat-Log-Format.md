@@ -1,0 +1,1 @@
+https://github.com/magey/classic-warrior/wiki/Combat-log-format
